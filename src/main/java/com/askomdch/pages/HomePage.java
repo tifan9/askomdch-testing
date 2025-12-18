@@ -27,6 +27,18 @@ public class HomePage {
         clickElement("Store");
         return new ShopPage(driver);
     }
+    // search for a product ✅
+    public StoreSearchPage searchProduct(){
+        clickElement("SHOP NOW");
+        return new StoreSearchPage(driver);
+    }
+    // slider section
+    public StoreSliderPage slider(){
+        clickElement("SHOP NOW");
+        return new StoreSliderPage(driver);
+    }
+
+
     // click on account ✅
     public AccountPage clickAccount(){
         clickElement("Account");
